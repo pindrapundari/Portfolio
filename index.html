@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pundari | Developer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>PS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HOME SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated background particles -->
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Pundari</h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-intro">
+          A passionate developer building elegant digital experiences — from sleek front-ends
+          to robust back-end systems. I turn ideas into reality with clean, scalable code.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Let's Talk <i class="fas fa-arrow-right"></i></a>
+          <a href="Pavan Sai-Resume.pdf" class="btn btn-outline" download>
+            <i class="fas fa-download"></i> Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/pindrapundari" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href=" https://www.linkedin.com/in/pundari13" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto: pundaripindra@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-ring"></div>
+        <div class="hero-image-card">
+          <!-- Profile image placeholder — replace src with your photo -->
+          <img
+            src="pro.jpeg"
+            alt="Alex Morgan"
+            class="hero-img"
+          />
+        </div>
+        <div class="floating-badge badge-1"><i class="fas fa-code"></i> Open to Work</div>
+        <div class="floating-badge badge-2"><i class="fas fa-star"></i> Fresher</div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Who I Am</p>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-image-frame">
+            <img
+              src="Profile pic.jpeg"
+              alt="About Alex"
+              class="about-img"
+            />
+            <div class="about-image-overlay">
+              <span>Pundari</span>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <strong>3+</strong><span>Years Coding</span>
+            </div>
+            <div class="stat-card">
+              <strong>5+</strong><span>Projects</span>
+            </div>
+            <div class="stat-card">
+              <strong>10+</strong><span>Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h3>Developer, Problem Solver &amp; Continuous Learner</h3>
+          <p>
+            Hi! I'm <strong>Pundari</strong>, a full-stack developer and computer science student
+            with a passion for building things that live on the internet. I specialize in creating
+            intuitive, performant, and visually compelling digital experiences.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new technologies, contributing to open-source projects,
+            or leveling up through certifications. I believe great software is born at the intersection
+            of engineering rigor and thoughtful design.
+          </p>
+          <ul class="about-details">
+            <li><i class="fas fa-map-marker-alt"></i> Seethanagaram, Rajahmundry</li>
+            <li><i class="fas fa-graduation-cap"></i> B.Tech. Computer Science</li>
+            <li><i class="fas fa-briefcase"></i> Available for Freelance</li>
+            <li><i class="fas fa-heart"></i> Open Source Enthusiast</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-wrapper">
+        <!-- Skill Cards -->
+        <div class="skills-grid reveal">
+          <div class="skill-card" data-skill="HTML5">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">HTML5</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="CSS3">
+            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">CSS3 / SCSS</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="50"></div></div>
+              <span class="skill-pct">50%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="JavaScript">
+            <div class="skill-icon"><i class="fab fa-js"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">JavaScript</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="40"></div></div>
+              <span class="skill-pct">40%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="Java">
+            <div class="skill-icon"><i class="fab fa-java"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">Java</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="45"></div></div>
+              <span class="skill-pct">45%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="React">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">React.js</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="30"></div></div>
+              <span class="skill-pct">30%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="Node">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">Node.js</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="30"></div></div>
+              <span class="skill-pct">30%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="Git">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">Git &amp; GitHub</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="60"></div></div>
+              <span class="skill-pct">60%</span>
+            </div>
+          </div>
+          <div class="skill-card" data-skill="Python">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <div class="skill-info">
+              <div class="skill-label">Python</div>
+              <div class="skill-bar"><div class="skill-fill" data-pct="50"></div></div>
+              <span class="skill-pct">50%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Tag Cloud -->
+        <div class="tech-tags reveal">
+          <h3>Also Familiar With</h3>
+          <div class="tags-cloud">
+            <span class="tag">MongoDB</span><span class="tag">SQL</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Bootstrap</span><span class="tag">Tailwind CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">My Journey</p>
+        <h2 class="section-title">Education &amp; <span class="accent">Background</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-date">2023 – 2027</div>
+            <h3 class="timeline-title">Bachelor of Technology in Computer Science</h3>
+            <p class="timeline-place"><i class="fas fa-university"></i> Aditya University, Surampalem</p>
+            <p class="timeline-desc">
+              Focused on software engineering, data structures, algorithms, and web development.
+              Graduated with a GPA of 7.3/10.0 .
+            </p>
+            <div class="timeline-tags">
+              <span>Algorithms</span><span>OOP</span><span>Databases</span><span>Networks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+  <div class="timeline-dot"></div>
+  <div class="timeline-card">
+    <div class="timeline-date">2021 – 2023</div>
+    <h3 class="timeline-title">Intermediate Education</h3>
+    <p class="timeline-place"><i class="fas fa-school"></i> Aditya Junior College, Rajahmundry</p>
+    <p class="timeline-desc">
+      Focused on core MPC curriculum, building a strong foundation in Mathematics,
+      Physics, and Chemistry. Actively participated in academic and science-related activities,
+      demonstrating analytical and problem-solving skills, and collaborating with peers to enhance
+      learning and academic performance.
+    </p>
+    <div class="timeline-tags">
+      <span>Mathematics</span><span>Physics</span><span>Chemistry</span>
+    </div>
+  </div>
+</div>
+        <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+                <div class="timeline-date">2020 – 2021</div>
+                <h3 class="timeline-title">Secondary School Education</h3>
+                <p class="timeline-place"><i class="fas fa-graduation-cap"></i> Sri Harshavardhana H.S. Raghudevapuram</p>
+                <p class="timeline-desc">
+                Completed secondary education with a strong focus on core academic disciplines. 
+                Developed a solid foundation in analytical thinking and problem-solving.
+                </p>
+                <div class="timeline-tags">
+                <span>Mathematics</span><span>Physical Science</span><span>English</span><span>Social Studies</span>
+                </div>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="section section-dark" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-img-wrap">
+            <div class="project-img project-img-1"></div>
+            <div class="project-overlay">
+              <a href="https://github.com/pindrapundari/Rock-Paper-Scissors" target="_blank" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="https://pindrapundari.github.io/Rock-Paper-Scissors/" target="_blank" class="overlay-btn overlay-btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h3>Rock Paper Scissors Game</h3>
+            <p>A responsive and interactive Rock Paper Scissors web application built using HTML, CSS, and JavaScript. It allows users to play against the computer with real-time results, smooth animations, and a clean, mobile-friendly design.</p>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-img-wrap">
+            <div class="project-img project-img-2"></div>
+            <div class="project-overlay">
+              <a href="https://github.com/pindrapundari/Smart-Calculator" target="_blank" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="https://pindrapundari.github.io/Smart-Calculator/" target="_blank" class="overlay-btn overlay-btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h3>Smart Calculator</h3>
+            <p>A responsive and user-friendly calculator web application built using HTML, CSS, and JavaScript. It performs basic arithmetic operations with a clean UI, smooth interactions, and mobile-friendly design.</p>
+          </div>
+        </div>
+
+        
+        <div class="project-card reveal">
+          <div class="project-img-wrap">
+            <div class="project-img project-img-6"></div>
+            <div class="project-overlay">
+              <a href="https://github.com/pindrapundari/Quote-Generator" target="_blank" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="https://pindrapundari.github.io/Quote-Generator/" target="_blank" class="overlay-btn overlay-btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>JavaScript</span><span>Canvas API</span></div>
+            <h3>Quote Generator — Inspiration App</h3>
+            <p>A browser-based random quote generator featuring dynamic content, smooth animations, and social sharing — built entirely with vanilla JavaScript, HTML, and CSS.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS SECTION ========== -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Credentials</p>
+        <h2 class="section-title">My <span class="accent">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+            <div class="cert-icon"><i class="fab fa-java"></i></div>
+            <div class="cert-badge">2024</div>
+            <h3>Java Foundations</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Oracle</p>
+            <p class="cert-desc">Demonstrates a solid understanding of Java programming, including object-oriented concepts, data types, and core algorithmic structures.</p>
+            <a href="Oracle Java Foundations.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="cert-card reveal">
+            <div class="cert-icon"><i class="fab fa-python"></i></div>
+            <div class="cert-badge">2024</div>
+            <h3>Python Essentials</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Cisco Networking Academy</p>
+            <p class="cert-desc">Covers fundamental programming concepts in Python, including syntax, data structures, and basic algorithmic problem-solving.</p>
+            <a href="Python_Essentials_1_certificate  cisco.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="cert-card reveal">
+            <div class="cert-icon"><i class="fas fa-desktop"></i></div>
+            <div class="cert-badge">2024</div>
+            <h3>Operating Systems Basics</h3>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Cisco Networking Academy</p>
+            <p class="cert-desc">Explores core OS architecture, process management, file systems, and fundamental system administration principles.</p>
+            <a href="Operating system basics cisco.pdf" target="_blank"  class="cert-link">View Certificate <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Say Hello</p>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <h3>Let's work together</h3>
+          <p>
+            Whether you have a project idea, a job opportunity, or just want to chat about tech —
+            my inbox is always open. I'll get back to you within 24 hours!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:pundaripindra@gmail.com" class="contact-link">
+              <span class="contact-link-icon"><i class="fas fa-envelope"></i></span>
+              <div>
+                <strong>Email</strong>
+                <span> pundaripindra@gmail.com</span>
+              </div>
+            </a>
+            <a href=" https://www.linkedin.com/in/pundari13" target="_blank" class="contact-link">
+              <span class="contact-link-icon"><i class="fab fa-linkedin"></i></span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/pundari13</span>
+              </div>
+            </a>
+            <a href="https://github.com/pindrapundari" target="_blank" class="contact-link">
+              <span class="contact-link-icon"><i class="fab fa-github"></i></span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/pindrapundari</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" action="https://formsubmit.co/pundaripindra@gmail.com" method="POST">
+
+            <!-- Hidden settings -->
+            <input type="hidden" name="_subject" value="New Portfolio Message!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or just say hi..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>PS<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-text">
+          Crafted with <i class="fas fa-heart" style="color:#00e5c7"></i> by Pundari &copy; <span id="year"></span>
+        </p>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:pundaripindra@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
